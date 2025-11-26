@@ -1,0 +1,28 @@
+{
+  "name": "ocoffee",
+  "version": "1.0.0",
+  "description": "Coffee store website",
+  "keywords": [
+    "Node.js",
+    "Express"
+  ],
+  "homepage": "https://github.com/O-clock-Francfort/SB04-ocoffee-YoannMis#readme",
+  "bugs": {
+    "url": "https://github.com/O-clock-Francfort/SB04-ocoffee-YoannMis/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Francfort/SB04-ocoffee-YoannMis.git"
+  },
+  "license": "ISC",
+  "author": "Yoann Mis",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  }
+}
