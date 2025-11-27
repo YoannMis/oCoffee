@@ -14,4 +14,11 @@ const catalogRouter = Router();
  */
 catalogRouter.get('/Catalogue', catalogController.displayCatalog);
 
+/**
+ * GET /Catalogue/Cafe/:reference
+ * Route for rendering the coffee-details page.
+ * Calls the displayCoffee method from catalogController.
+ */
+catalogRouter.get('/Catalogue/Cafe/', catalogController.displayCoffee);
+
 export default catalogRouter;

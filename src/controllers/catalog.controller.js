@@ -12,4 +12,14 @@ export default {
   displayCatalog: (req, res) => {
     res.render('catalog');
   },
+
+  /**
+   * Renders the coffee-details page.
+   * @function
+   * @param {import('express').Request} req - Express request object
+   * @param {import('express').Response} res - Express response object
+   */
+  displayCoffee: (req, res) => {
+    res.render('coffee-details');
+  },
 };
