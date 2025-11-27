@@ -8,7 +8,13 @@
   <meta name="description" content="La boutique de oCoffee des frères Pepper, spécialistes du café à Hauts-de-Cloques">
 
   <!-- Title -->
-  <title>oCoffee</title>
+  <title>
+    <% if(typeof pageTitle !== 'undefined') { %>
+      <%= pageTitle %>
+    <% } else { %>
+      oCoffee
+    <% } %>
+  </title>
 
   <!-- Common styles -->
   <link rel="stylesheet" href="./css/reset.css">
@@ -17,15 +23,18 @@
   <link rel="stylesheet" href="./css/layout.css">
 
   <!-- Style -->
-  <link rel="stylesheet" href="./css/home.css">
+  <link rel="stylesheet" href="<%= style %>">
 
   <!-- Common scripts -->
-  <script defer src="../js/header.js"></script>
+  <script defer src="./js/header.js"></script>
+  <% if(typeof script !== 'undefined') { %>
+    <script defer src="<%= script %>"></script>
+  <% } %>
 </head>
 
 <body>
   <header>
-    <a href="#">
+    <a href="/">
       <img src="./images/logo.svg" alt="logo oCoffee">
       oCoffee
     </a>
@@ -36,9 +45,9 @@
       </button>
 
       <ul>
-        <li><a href="#">Accueil</a></li>
-        <li><a href="#">Catalogue</a></li>
-        <li><a href="#">Boutique</a></li>
+        <li><a href="/">Accueil</a></li>
+        <li><a href="/Catalogue">Catalogue</a></li>
+        <li><a href="/Boutique">Boutique</a></li>
       </ul>
     </nav>
   </header>
