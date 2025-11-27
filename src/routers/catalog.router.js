@@ -1,0 +1,17 @@
+import { Router } from "express";
+import catalogController from "../controllers/catalog.controller.js";
+
+/**
+ * Router for handling catalog related routes.
+ * @module routers/catalogRouter
+ */
+const catalogRouter = Router();
+
+/**
+ * GET /Catalogue
+ * Route for rendering the catalog page.
+ * Calls the displayCatalog method from catalogController.
+ */
+catalogRouter.get('/Catalogue', catalogController.displayCatalog);
+
+export default catalogRouter;
