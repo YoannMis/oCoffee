@@ -1,0 +1,162 @@
+[
+  {
+    "reference": "100955890",
+    "name": "Espresso",
+    "description": "Café fort et concentré préparé en faisant passer de l'eau chaude à travers du café finement moulu.",
+    "origin": "Italie",
+    "image": "100955890.png",
+    "price": 20.99,
+    "available": true,
+    "coffee_attributes": ["Corsé", "Épicé"]
+  },
+  {
+    "reference": "100955894",
+    "name": "Columbian",
+    "description": "Café moyennement corsé avec une acidité vive et une saveur riche.",
+    "origin": "Colombie",
+    "image": "100955894.png",
+    "price": 18.75,
+    "available": true,
+    "coffee_attributes": ["Acide"]
+  },
+  {
+    "reference": "105589090",
+    "name": "Ethiopian Yirgacheffe",
+    "description": "Réputé pour son arôme floral, son acidité vive et ses notes de saveur citronnée.",
+    "origin": "Éthiopie",
+    "image": "105589090.png",
+    "price": 22.50,
+    "available": true,
+    "coffee_attributes": ["Doux", "Fruité"]
+  },
+  {
+    "reference": "134009550",
+    "name": "Brazilian Santos",
+    "description": "Café doux et lisse avec un profil de saveur de noisette.",
+    "origin": "Brésil",
+    "image": "134009550.png",
+    "price": 17.80,
+    "available": true,
+    "coffee_attributes": ["Doux"]
+  },
+  {
+    "reference": "256505890",
+    "name": "Guatemalan Antigua",
+    "description": "Café corsé avec des nuances chocolatées et une pointe d'épice.",
+    "origin": "Guatemala",
+    "image": "256505890.png",
+    "price": 21.25,
+    "available": true,
+    "coffee_attributes": ["Corsé"]
+  },
+  {
+    "reference": "295432730",
+    "name": "Kenyan AA",
+    "description": "Café complexe connu pour son acidité rappelant le vin et ses saveurs fruitées.",
+    "origin": "Kenya",
+    "image": "295432730.png",
+    "price": 23.70,
+    "available": true,
+    "coffee_attributes": ["Doux", "Acide"]
+  },
+  {
+    "reference": "302932754",
+    "name": "Sumatra Mandheling",
+    "description": "Café profond et terreux avec un corps lourd et une faible acidité.",
+    "origin": "Indonésie",
+    "image": "302932754.png",
+    "price": 19.95,
+    "available": true,
+    "coffee_attributes": ["Corsé"]
+  },
+  {
+    "reference": "327302954",
+    "name": "Costa Rican Tarrazu",
+    "description": "Café vif et net avec une finition propre et une acidité vive.",
+    "origin": "Costa Rica",
+    "image": "327302954.png",
+    "price": 24.50,
+    "available": true,
+    "coffee_attributes": ["Acide"]
+  },
+  {
+    "reference": "549549090",
+    "name": "Vietnamese Robusta",
+    "description": "Café audacieux et fort avec une saveur robuste distinctive.",
+    "origin": "Vietnam",
+    "image": "549549090.png",
+    "price": 16.75,
+    "available": true,
+    "coffee_attributes": ["Épicé"]
+  },
+  {
+    "reference": "582954954",
+    "name": "Tanzanian Peaberry",
+    "description": "Acidité vive avec un profil de saveur rappelant le vin et un corps moyen.",
+    "origin": "Tanzanie",
+    "image": "582954954.png",
+    "price": 26.80,
+    "available": true,
+    "coffee_attributes": ["Fruité", "Corsé"]
+  },
+  {
+    "reference": "589100954",
+    "name": "Jamaican Blue Mountain",
+    "description": "Reconnu pour sa saveur douce, son acidité vive et son absence d'amertume.",
+    "origin": "Jamaïque",
+    "image": "589100954.png",
+    "price": 39.25,
+    "available": true,
+    "coffee_attributes": ["Doux"]
+  },
+  {
+    "reference": "650753915",
+    "name": "Rwandan Bourbon",
+    "description": "Café avec des notes florales prononcées, une acidité vive et un corps moyen.",
+    "origin": "Rwanda",
+    "image": "650753915.png",
+    "price": 21.90,
+    "available": true,
+    "coffee_attributes": ["Fruité"]
+  },
+  {
+    "reference": "795501340",
+    "name": "Panamanian Geisha",
+    "description": "Café rare aux arômes floraux complexes, une acidité brillante et un profil de saveur distinctif.",
+    "origin": "Panama",
+    "image": "795501340.png",
+    "price": 42.00,
+    "available": true,
+    "coffee_attributes": ["Fruité"]
+  },
+  {
+    "reference": "954589100",
+    "name": "Peruvian Arabica",
+    "description": "Café équilibré avec des notes de chocolat, une acidité modérée et un corps velouté.",
+    "origin": "Pérou",
+    "image": "954589100.png",
+    "price": 19.40,
+    "available": false,
+    "coffee_attributes": ["Corsé", "Chocolaté"]
+  },
+  {
+    "reference": "958090105",
+    "name": "Hawaiian Kona",
+    "description": "Café rare au goût riche, une acidité douce et des nuances subtiles.",
+    "origin": "Hawaï",
+    "image": "958090105.png",
+    "price": 55.75,
+    "available": false,
+    "coffee_attributes": ["Doux"]
+  },
+  {
+    "reference": "691550753",
+    "name": "Nicaraguan Maragogipe",
+    "description": "Café avec des notes de fruits, une acidité vive et un corps plein.",
+    "origin": "Nicaragua",
+    "image": "691550753.png",
+    "price": 28.60,
+    "available": false,
+    "coffee_attributes": ["Corsé", "Fruité"]
+  }
+]
