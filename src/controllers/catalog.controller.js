@@ -1,3 +1,5 @@
+import coffees from '../../data/coffee-sample-data.json' with { type: 'json' };
+
 /**
  * Controller for handling catalog page logic.
  * @module controllers/catalogController
@@ -10,7 +12,7 @@ export default {
    * @param {import('express').Response} res - Express response object
    */
   displayCatalog: (req, res) => {
-    res.render('catalog');
+    res.render('catalog', { coffees });
   },
 
   /**
