@@ -3,9 +3,9 @@
  * Sets up the Express server, view engine, static files, and routing.
  */
 
-import express from "express";
+import express from 'express';
 import 'dotenv/config';
-import router from "./src/routers/index.router.js";
+import router from './src/routers/index.router.js';
 
 // Get the port from environment variables
 const PORT = process.env.PORT;
