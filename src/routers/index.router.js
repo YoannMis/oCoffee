@@ -1,9 +1,8 @@
 import { Router } from "express";
+import homeRouter from "./home.router.js";
 
 const router = Router();
 
-router.get('/', (req, res) => {
-  res.render('home');
-});
+router.use(homeRouter);
 
 export default router;
