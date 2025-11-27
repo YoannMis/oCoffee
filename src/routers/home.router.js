@@ -1,5 +1,5 @@
-import { Router } from "express";
-import homeController from "../controllers/home.controller.js";
+import { Router } from 'express';
+import homeController from '../controllers/home.controller.js';
 
 /**
  * Router for handling home page related routes.

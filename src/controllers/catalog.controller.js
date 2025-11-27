@@ -12,4 +12,4 @@ export default {
   displayCatalog: (req, res) => {
     res.render('catalog');
   },
-}
+};

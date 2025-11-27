@@ -1,5 +1,5 @@
-import { Router } from "express";
-import catalogController from "../controllers/catalog.controller.js";
+import { Router } from 'express';
+import catalogController from '../controllers/catalog.controller.js';
 
 /**
  * Router for handling catalog related routes.

@@ -1,6 +1,6 @@
-import { Router } from "express";
-import homeRouter from "./home.router.js";
-import catalogRouter from "./catalog.router.js";
+import { Router } from 'express';
+import homeRouter from './home.router.js';
+import catalogRouter from './catalog.router.js';
 
 /**
  * Main router that combines all sub-routers for the application.
