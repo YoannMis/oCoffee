@@ -21,4 +21,11 @@ catalogRouter.get('/Catalogue', catalogController.displayCatalog);
  */
 catalogRouter.get('/Catalogue/Cafe/:reference', catalogController.displayCoffee);
 
+/**
+ * GET /test_db_connection
+ * Testing Route to test the connection to database.
+ * Calls the displayCoffees method from catalogController.
+ */
+catalogRouter.get('/test_db_connection', catalogController.displayCoffees);
+
 export default catalogRouter;
