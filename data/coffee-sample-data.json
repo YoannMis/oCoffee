@@ -6,7 +6,7 @@
     "origin": "Italie",
     "image": "100955890.png",
     "price": 20.99,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Corsé", "Épicé"]
   },
   {
@@ -16,7 +16,7 @@
     "origin": "Colombie",
     "image": "100955894.png",
     "price": 18.75,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Acide"]
   },
   {
@@ -26,7 +26,7 @@
     "origin": "Éthiopie",
     "image": "105589090.png",
     "price": 22.50,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Doux", "Fruité"]
   },
   {
@@ -36,7 +36,7 @@
     "origin": "Brésil",
     "image": "134009550.png",
     "price": 17.80,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Doux"]
   },
   {
@@ -46,7 +46,7 @@
     "origin": "Guatemala",
     "image": "256505890.png",
     "price": 21.25,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Corsé"]
   },
   {
@@ -56,7 +56,7 @@
     "origin": "Kenya",
     "image": "295432730.png",
     "price": 23.70,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Doux", "Acide"]
   },
   {
@@ -66,7 +66,7 @@
     "origin": "Indonésie",
     "image": "302932754.png",
     "price": 19.95,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Corsé"]
   },
   {
@@ -76,7 +76,7 @@
     "origin": "Costa Rica",
     "image": "327302954.png",
     "price": 24.50,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Acide"]
   },
   {
@@ -86,7 +86,7 @@
     "origin": "Vietnam",
     "image": "549549090.png",
     "price": 16.75,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Épicé"]
   },
   {
@@ -96,7 +96,7 @@
     "origin": "Tanzanie",
     "image": "582954954.png",
     "price": 26.80,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Fruité", "Corsé"]
   },
   {
@@ -106,7 +106,7 @@
     "origin": "Jamaïque",
     "image": "589100954.png",
     "price": 39.25,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Doux"]
   },
   {
@@ -116,7 +116,7 @@
     "origin": "Rwanda",
     "image": "650753915.png",
     "price": 21.90,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Fruité"]
   },
   {
@@ -126,7 +126,7 @@
     "origin": "Panama",
     "image": "795501340.png",
     "price": 42.00,
-    "available": true,
+    "availability": true,
     "coffee_attributes": ["Fruité"]
   },
   {
@@ -136,7 +136,7 @@
     "origin": "Pérou",
     "image": "954589100.png",
     "price": 19.40,
-    "available": false,
+    "availability": false,
     "coffee_attributes": ["Corsé", "Chocolaté"]
   },
   {
@@ -146,7 +146,7 @@
     "origin": "Hawaï",
     "image": "958090105.png",
     "price": 55.75,
-    "available": false,
+    "availability": false,
     "coffee_attributes": ["Doux"]
   },
   {
@@ -156,7 +156,7 @@
     "origin": "Nicaragua",
     "image": "691550753.png",
     "price": 28.60,
-    "available": false,
+    "availability": false,
     "coffee_attributes": ["Corsé", "Fruité"]
   }
 ]

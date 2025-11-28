@@ -24,7 +24,6 @@ export default {
   displayCoffee: (req, res) => {
     const coffeeRef = req.params.reference;
     const coffee = coffees.find((coffee) => coffee.reference === coffeeRef);
-    console.table(coffee);
     // Sort the coffees array by reference in descending order
     const sortedCoffees = coffees.toSorted((a, b) => b.reference - a.reference);
 
