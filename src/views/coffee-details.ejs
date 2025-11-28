@@ -1,5 +1,40 @@
-<%- include('partials/header.ejs') %>
+<%- include('partials/header.ejs', {
+  pageTitle: 'oCoffee | Café',
+  style: './css/coffee.css'
+}) %>
 
-  <h1>COFFEE DETAILS</h1>
+  <section id="product-details">
+    <img src="../../public/images/coffees/<% coffee.image %>" alt="<%= `image de café ${coffee.name}` %>">
+    <article>
+      <h2><%= coffee.name %></h2>
+      <p>Origine : <%= coffee.origin %></p>
+      <p>Prix : <%= coffee.price %> €/kg</p>
+      <p>Disponibilité : <%= coffee.availability %></p>
+    </article>
+    <p><%= coffee.description %></p>
+    <p>Caractéristiques :
+    <% for( const attribute of coffee.coffee_attributes) { %>
+      <%= attribute %>
+    <% } %>
+    </p>
+  </section>
+
+  <section id="other-products">
+      <h2>Vous aimerez aussi</h2>
+      
+      <ul>
+        <% for( const product of coffees ) { %>
+          <li>
+            <article>
+              <img src="./images/coffees/<%= product.image %>" alt="<%= `image de café ${product.name}` %>">
+              <div>
+                <h3><%= product.name %></h3>
+                <a class="button-outline" href="/Catalogue/Cafe/<%= product.reference %>">Voir le détail</a>
+              </div>
+            </article>
+          </li>
+        <% } %>
+      </ul>
+    </section>
 
 <%- include('partials/footer.ejs') %>

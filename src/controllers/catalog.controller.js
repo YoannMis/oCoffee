@@ -22,6 +22,17 @@ export default {
    * @param {import('express').Response} res - Express response object
    */
   displayCoffee: (req, res) => {
-    res.render('coffee-details');
+    const coffeeRef = req.params.reference;
+    const coffee = coffees.find((coffee) => coffee.reference === coffeeRef);
+    console.table(coffee);
+    // Sort the coffees array by reference in descending order
+    const sortedCoffees = coffees.toSorted((a, b) => b.reference - a.reference);
+
+    // Select the three latest coffees
+    const threeLatestCoffees = sortedCoffees.slice(0, 3);
+    res.render('coffee-details', {
+      coffee,
+      coffees: threeLatestCoffees
+    });
   },
 };
