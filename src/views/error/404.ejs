@@ -1,17 +1,17 @@
-<%- include('partials/header', { style: '/css/error404.css' }) %>
+<%- include('../partials/header', { style: '/css/error404.css' }) %>
 
   <div class="error-content">
     <div class="error-image">
-      <img src="/images/404-coffee-spill.svg" alt="Tasse de café renversée">
+      <img src="/images/404-coffee-spill.jpg" alt="Tasse de café renversée">
     </div>
 
     <h1>Oups, il semblerait que votre café se soit renversé !</h1>
     <p>La page que vous cherchez n’existe pas ou a été déplacée.</p>
 
     <div class="error-actions">
-      <a href="/">Retour à l’accueil</a>
-      <a href="/Catalogue">Découvrir notre catalogue</a>
+      <a href="/" class="button btn-home">Retour à l’accueil</a>
+      <a href="/Catalogue" class="button">Découvrir notre catalogue</a>
     </div>
   </div>
 
-<%- include('partials/footer') %>
+<%- include('../partials/footer') %>
