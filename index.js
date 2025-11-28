@@ -6,6 +6,7 @@
 import express from 'express';
 import 'dotenv/config';
 import router from './src/routers/index.router.js';
+import { render } from 'ejs';
 
 // Get the port from environment variables
 const PORT = process.env.PORT;
@@ -28,6 +29,19 @@ app.use(express.static('./public'));
  * Use the main router for handling all routes.
  */
 app.use(router);
+
+/**
+ * Middleware to handle 404 Not Found errors.
+ * Renders the custom 404 error page when no route matches the request.
+ *
+ * @function
+ * @param {import('express').Request} req - Express request object
+ * @param {import('express').Response} res - Express response object
+ * @returns {void}
+ */
+app.use((req, res) => {
+  res.status(404).render('error/404');
+});
 
 /**
  * Start the server and listen on the specified port.
