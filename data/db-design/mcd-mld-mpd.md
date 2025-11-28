@@ -57,7 +57,7 @@ CREATE TABLE IF NOT EXISTS coffees (
     coffee_ref INT NOT NULL PRIMARY KEY,
     coffee_name VARCHAR(128) NOT NULL,
     description TEXT,
-    image BYTEA,
+    image VARCHAR(128),
     price DECIMAL(4,2),
     availability BOOLEAN DEFAULT FALSE,
     attributes_id INT REFERENCES coffee_attributes(attribute_id)
