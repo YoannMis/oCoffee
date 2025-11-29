@@ -27,4 +27,26 @@ export default {
     const result = await client.query(selectCoffeesQuery);
     return result.rows;
   },
+  /**
+   * Retrieve all coffees with their country information from the database.
+   *
+   * @async
+   * @function getAllCoffees
+   * @returns {Promise<Array<Object>>} Array of coffee objects with country information
+   */
+  async getAllCoffees() {
+    // SQL query to select all coffees with their country name
+    const selectCoffeesQuery = `
+      SELECT c.coffee_ref, c.coffee_name, c.image, c.price,
+      o.name
+      FROM coffees c
+      INNER JOIN coffees_have_countries
+      USING(coffee_ref)
+      INNER JOIN countries o
+      USING(country_id)
+    `;
+
+    const result = await client.query(selectCoffeesQuery);
+    return result.rows;
+  },
 };
