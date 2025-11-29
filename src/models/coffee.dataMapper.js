@@ -9,18 +9,22 @@ import client from './databaseClient.js';
  */
 export default {
   /**
-   * Retrieve all coffees from the database.
+   * Retrieve the three latest coffees from the database.
    *
    * @async
-   * @function getAllCoffees
-   * @returns {Promise<Array<Object>>} Array of coffee objects from the database
+   * @function getThreeLatestCoffees
+   * @returns {Promise<Array<Object>>} Array of the three latest coffee objects (reference, name, image)
    */
-  async getAllCoffees() {
-    // Execute SQL query to fetch all coffees
-    const results = await client.query(`
-      SELECT *
-      FROM coffees;
-    `);
-    return results.rows;
+  async getThreeLatestCoffees() {
+    // SQL query to select the three most recent coffees by reference
+    const selectCoffeesQuery = `
+      SELECT c.coffee_ref, c.coffee_name, c.image
+      FROM coffees c
+      ORDER BY c.coffee_ref DESC
+      LIMIT 3
+    `;
+
+    const result = await client.query(selectCoffeesQuery);
+    return result.rows;
   },
 };
