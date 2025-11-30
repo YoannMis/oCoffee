@@ -94,4 +94,32 @@ export default {
     const result = await client.query(selectCoffeeAttributesQuery);
     return result.rows[0];
   },
+  /**
+   * Retrieve three random coffees from the database, excluding a specific reference.
+   *
+   * This method selects three random coffees, excluding the coffee with the given reference,
+   * and includes their origin information.
+   *
+   * @async
+   * @function getThreeCoffeesRandomly
+   * @param {string|number} reference - The reference of the coffee to exclude from the results
+   * @returns {Promise<Array<Object>>} Array of three random coffee objects with origin
+   */
+  async getThreeCoffeesRandomly(reference) {
+    // SQL query to select three random coffees, excluding the given reference
+    const selectThreeCoffeesRandomlyQuery = `
+      SELECT c.*, o.name AS origin
+      FROM coffees c
+      INNER JOIN coffees_have_countries
+      USING(coffee_ref)
+      INNER JOIN countries o
+      USING(country_id)
+      WHERE c.coffee_ref <> ${reference}
+      ORDER BY RANDOM()
+      LIMIT 3;
+    `;
+
+    const result = await client.query(selectThreeCoffeesRandomlyQuery);
+    return result.rows;
+  }
 };

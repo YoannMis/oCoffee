@@ -19,6 +19,8 @@ catalogRouter.get('/Catalogue', catalogController.displayCatalog);
  * Route for rendering the coffee-details page.
  * Calls the displayCoffee method from catalogController.
  */
-catalogRouter.get('/Catalogue/Cafe/:reference', catalogController.displayCoffee);
+catalogRouter.get('/Catalogue/Cafe/:reference',
+  catalogController.displayCoffeeDetails
+);
 
 export default catalogRouter;

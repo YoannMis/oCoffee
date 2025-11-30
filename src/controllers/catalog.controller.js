@@ -29,15 +29,15 @@ export default {
   /**
    * Render the coffee details page for a specific coffee.
    *
-   * This method fetches a coffee by its reference and its attributes, then renders the 'coffee-details' view
-   * with the coffee object and a string of its attributes.
+   * This method fetches a coffee by its reference, its attributes, and three random coffees (excluding the current one),
+   * then renders the 'coffee-details' view with the coffee object, a string of its attributes, and the random coffees.
    *
    * @async
-   * @function displayCoffee
+   * @function displayCoffeeDetails
    * @param {import('express').Request} req - Express request object
    * @param {import('express').Response} res - Express response object
    */
-  async displayCoffee(req, res) {
+  async displayCoffeeDetails(req, res) {
     // Get the coffee reference from the URL parameters
     const coffeeRef = req.params.reference;
     // Fetch the coffee object from the database
@@ -51,11 +51,14 @@ export default {
         coffeeAttributes.push(coffeeAttributesObj[attribute]);
       }
     }
+    // Fetch three random coffees, excluding the current one
+    const threeCoffeesGotRandomly = await coffeeDataMapper.getThreeCoffeesRandomly(coffeeRef);
 
-    // Render the coffee-details page with the coffee and its attributes
+    // Render the coffee-details page with the coffee, its attributes, and three random coffees
     res.render('coffee-details', {
       coffee,
       coffeeAttributes: coffeeAttributes.join(', '),
+      coffees: threeCoffeesGotRandomly,
     });
   },
 };

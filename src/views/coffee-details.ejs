@@ -22,22 +22,22 @@
     <p>Caractéristiques : <%= coffeeAttributes %>   </p>
   </section>
 
-  <!-- <section id="other-products">
+  <section id="other-products">
       <h2>Vous aimerez aussi</h2>
       
       <ul>
-        <%# for( const product of coffees ) { %>
+        <% for( const coffee of coffees ) { %>
           <li>
             <article>
-              <img src="/images/coffees/<%# product.image %>" alt="<%# `image de café ${product.name}` %>">
+              <img src="/images/coffees/<%= coffee.image %>" alt="<%= `image de café ${coffee.coffee_name}` %>">
               <div>
-                <h3><%# product.name %></h3>
-                <a class="button-outline" href="/Catalogue/Cafe/<%# product.reference %>">Voir le détail</a>
+                <h3><%= coffee.coffee_name %></h3>
+                <a class="button-outline" href="/Catalogue/Cafe/<%= coffee.coffee_ref %>">Voir le détail</a>
               </div>
             </article>
           </li>
-        <%# } %>
+        <% } %>
       </ul>
-    </section> -->
+    </section>
 
 <%- include('partials/footer') %>
