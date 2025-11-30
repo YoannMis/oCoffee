@@ -38,7 +38,7 @@ export default {
     // SQL query to select all coffees with their country name
     const selectCoffeesQuery = `
       SELECT c.coffee_ref, c.coffee_name, c.image, c.price,
-      o.name
+      o.name AS origin
       FROM coffees c
       INNER JOIN coffees_have_countries
       USING(coffee_ref)
