@@ -49,4 +49,49 @@ export default {
     const result = await client.query(selectCoffeesQuery);
     return result.rows;
   },
+  /**
+   * Retrieve a single coffee by its reference, including its origin.
+   *
+   * @async
+   * @function getCoffee
+   * @param {string} reference - The reference of the coffee to retrieve
+   * @returns {Promise<Object>} The coffee object with origin information
+   */
+  async getCoffee(reference) {
+    // SQL query to select a coffee and its origin by reference
+    const selectCoffeeQuery = `
+      SELECT c.*, o.name AS origin
+      FROM countries o
+      INNER JOIN coffees_have_countries
+      USING(country_id)
+      INNER JOIN coffees c
+      USING(coffee_ref)
+      WHERE c.coffee_ref = '${reference}'
+    `;
+
+    const result = await client.query(selectCoffeeQuery);
+    return result.rows[0];
+  },
+
+  /**
+   * Retrieve coffee attributes (intensity and tasting notes) by coffee reference.
+   *
+   * @async
+   * @function getCoffeeAttributes
+   * @param {string} reference - The reference of the coffee to retrieve attributes for
+   * @returns {Promise<Object>} The coffee attributes object (intensity, notes)
+   */
+  async getCoffeeAttributes(reference) {
+    // SQL query to select coffee attributes by reference
+    const selectCoffeeAttributesQuery = `
+      SELECT a.coffee_intensity AS intensity, a.coffee_tasting_notes AS notes
+      FROM coffee_attributes a
+      INNER JOIN coffees c
+      USING(attributes_id)
+      WHERE c.coffee_ref = '${reference}'
+    `;
+
+    const result = await client.query(selectCoffeeAttributesQuery);
+    return result.rows[0];
+  },
 };

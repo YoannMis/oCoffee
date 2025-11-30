@@ -4,9 +4,10 @@
 }) %>
 
   <section id="product-details">
-    <img src="/images/coffees/<%= coffee.image %>" alt="<%= `image de café ${coffee.name}` %>">
+    <img src="/images/coffees/<%= coffee.image %>" alt="<%= `image de café ${coffee.coffee_name}` %>">
     <article>
-      <h2><%= coffee.name %></h2>
+      <h2><%= coffee.coffee_name %></h2>
+      <em>Réf. : <%= coffee.coffee_ref %></em>
       <p>Origine : <%= coffee.origin %></p>
       <p>Prix : <%= coffee.price %> €/kg</p>
       <p>Disponibilité : 
@@ -18,29 +19,25 @@
       </p>
     </article>
     <p><%= coffee.description %></p>
-    <p>Caractéristiques :
-    <% for( const attribute of coffee.coffee_attributes) { %>
-      <%= attribute %>
-    <% } %>
-    </p>
+    <p>Caractéristiques : <%= coffeeAttributes %>   </p>
   </section>
 
-  <section id="other-products">
+  <!-- <section id="other-products">
       <h2>Vous aimerez aussi</h2>
       
       <ul>
-        <% for( const product of coffees ) { %>
+        <%# for( const product of coffees ) { %>
           <li>
             <article>
-              <img src="/images/coffees/<%= product.image %>" alt="<%= `image de café ${product.name}` %>">
+              <img src="/images/coffees/<%# product.image %>" alt="<%# `image de café ${product.name}` %>">
               <div>
-                <h3><%= product.name %></h3>
-                <a class="button-outline" href="/Catalogue/Cafe/<%= product.reference %>">Voir le détail</a>
+                <h3><%# product.name %></h3>
+                <a class="button-outline" href="/Catalogue/Cafe/<%# product.reference %>">Voir le détail</a>
               </div>
             </article>
           </li>
-        <% } %>
+        <%# } %>
       </ul>
-    </section>
+    </section> -->
 
 <%- include('partials/footer') %>
