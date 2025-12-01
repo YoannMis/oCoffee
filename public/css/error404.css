@@ -5,7 +5,7 @@
   margin-bottom: 5rem;
 }
 
-.error-content h1 {
+.error-content h2 {
   font-size: 2.5rem;
   text-align: center;
   margin-top: 2rem;
@@ -25,10 +25,10 @@
 }
 
 .error-image img {
-  display: block;
   width: 100%;
   border-radius: 0.7rem;
   object-fit: cover;
+  object-position: center;
 }
 
 .error-actions {
