@@ -4,6 +4,11 @@
   display: grid;
   grid-template: auto / repeat(2, 1fr);
   row-gap: 1rem;
+
+  @media screen and (max-width: 1280px) {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 #product-details img {
@@ -23,6 +28,10 @@
 
   h2 {
     font-size: 4rem;
+
+    @media screen and (max-width: 1280px) {
+      font-size: 2.5rem;
+    }
   }
 
   em {
@@ -30,6 +39,10 @@
     font-style: italic;
     margin-bottom: 3rem;
     font-size: 0.9rem;
+
+    @media screen and (max-width: 1280px) {
+      margin-bottom: 1rem;
+    }
   }
 
   p {
