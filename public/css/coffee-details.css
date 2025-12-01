@@ -1,0 +1,85 @@
+/* Product details */
+
+#product-details {
+  display: grid;
+  grid-template: auto / repeat(2, 1fr);
+  row-gap: 1rem;
+}
+
+#product-details img {
+  width: 100%;
+  height: 30dvh;
+  object-fit: cover;
+
+  border-radius: 0.5rem;
+
+  grid-column: 1 / 2;
+}
+
+#product-details article {
+  grid-column: 2 / 3;
+  place-self: center;
+  text-align: center;
+
+  h2 {
+    font-size: 4rem;
+  }
+
+  em {
+    display: block;
+    font-style: italic;
+    margin-bottom: 3rem;
+    font-size: 0.9rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+}
+
+.coffee-description {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  justify-self: center;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* Other products */
+
+#other-products ul {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  margin: 2.5rem 0;
+}
+
+#other-products li {
+  flex-grow: 1;
+  flex-basis: 16rem;
+}
+
+#other-products article {
+  background-color: var(--color-orange);
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  border-radius: 0.5rem;
+}
+
+#other-products article img {
+  width: 100%;
+  height: 15rem;
+  object-fit: cover;
+
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+#other-products article div {
+  padding: 1.5rem;
+}
+
+#other-products article a {
+  margin-top: 1rem;
+}

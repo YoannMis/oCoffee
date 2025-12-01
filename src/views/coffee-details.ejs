@@ -1,6 +1,6 @@
 <%- include('partials/header', {
   pageTitle: 'oCoffee | Café',
-  style: '/css/coffee.css'
+  style: '/css/coffee-details.css'
 }) %>
 
   <section id="product-details">
@@ -11,15 +11,18 @@
       <p>Origine : <%= coffee.origin %></p>
       <p>Prix : <%= coffee.price %> €/kg</p>
       <p>Disponibilité : 
-        <% if (coffee.availability) { %>
-          en stock
-        <% } else { %>
-          en rupture de stock
-        <% } %> 
+      <% if (coffee.availability) { %>
+        en stock
+      <% } else { %>
+        <span style="color: red;">en rupture de stock</span>
+      <% } %> 
       </p>
+      
     </article>
-    <p><%= coffee.description %></p>
-    <p>Caractéristiques : <%= coffeeAttributes %>   </p>
+    <div class="coffee-description">
+      <p><%= coffee.description %></p>
+      <p>Caractéristiques : <%= coffeeAttributes %></p>
+    </div>
   </section>
 
   <section id="other-products">
