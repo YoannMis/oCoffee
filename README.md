@@ -1,14 +1,92 @@
 # oCoffee – Site Vitrine pour une Boutique de Café
 
-**oCoffee** est un site vitrine pour une boutique de café haut de gamme, développé dans le cadre d'une formation en développement web. Ce projet met en avant une sélection de cafés issus du commerce équitable et durable, avec une attention particulière portée sur l'accessibilité, l'écologie et l'expérience utilisateur.
+**oCoffee** est un site vitrine pour une boutique de café haut de gamme, développé dans le cadre de ma formation de Concepteur Développeur d'Applications chez [O'Clock](https://oclock.io/formations/concepteur-application-web-ia).
 
 🔗 **Voir la démo (bientôt disponible)**
+
+## 🎯 Objectifs du Projet
+
+Ce projet a été réalisé dans le cadre de ma formation afin de **renforcer mes compétences techniques et méthodologiques** en un temps limité (3 jours). Voici les objectifs pédagogiques et professionnels visés :
+
+---
+
+### Objectifs Pédagogiques
+
+#### 1. Maîtrise des Concepts de Base de Données
+
++ **Conception de modèles de données** :
+  + Réaliser un **Modèle Conceptuel de Données (MCD)** pour structurer les informations.
+  + Transformer le MCD en **Modèle Logique (MLD)** et **Modèle Physique (MPD)**.
+  + Comprendre les relations entre les entités (ex : cafés, pays, caractéristiques).
++ **Implémentation avec PostgreSQL** :
+  + Créer une base de données relationnelle à partir du MPD.
+  + Écrire des requêtes SQL pour manipuler les données (CRUD).
+
+#### 2. Développement d’une Architecture MVC
+
++ **Comprendre le pattern MVC** :
+  + Séparer la logique métier (Modèles), l’interface utilisateur (Vues), et les interactions (Contrôleurs).
+  + Structurer un projet **Node.js** avec **Express** en suivant ce pattern.
++ **Création de vues dynamiques** :
+  + Utiliser **EJS** pour générer des pages dynamiques à partir des données.
+  + Intégrer des données issues de la base ou d’un fichier JSON.
+
+#### 3. Gestion des Erreurs et Expérience Utilisateur
+
++ **Créer des pages d’erreur personnalisées** (404, 500) pour améliorer la navigation.
++ **Implémenter des mécanismes de gestion d’erreurs** dans les contrôleurs.
++ **Valider les entrées utilisateur** pour éviter les erreurs côté serveur.
+
+#### 4. Responsive Design et Accessibilité
+
++ **Adapter le design pour tous les écrans** (mobile, tablette, desktop) avec CSS et les media queries.
++ **Respecter les bonnes pratiques d’accessibilité** (contraste des couleurs, balises sémantiques).
+
+---
+
+### Compétences Professionnelles Acquises
+
+#### 1. Organisation et Gestion de Projet
+
++ **Découper un projet en tâches gérables** avec un tableau Kanban (GitHub Projects).
++ **Prioriser les fonctionnalités** en fonction des contraintes de temps.
++ **Documenter son travail** (README, commentaires dans le code).
+
+#### 2. Développement Full-Stack
+
++ **Backend** :
+  + Configurer un serveur **Express.js** et gérer les routes.
+  + Se connecter à une base de données **PostgreSQL** avec le module `pg`.
+  + Écrire des requêtes SQL pour récupérer et manipuler des données.
++ **Frontend** :
+  + Créer des **vues dynamiques** avec EJS.
+  + Styliser les pages avec **CSS** et rendre le design responsive.
+
+#### 3. Résolution de Problèmes Techniques
+
++ **Déboguer des erreurs courantes** (ex : chemins des fichiers statiques, connexions à la base de données).
++ **Rechercher des solutions** dans la documentation, sur des forums et au besoin l'IA.
++ **Adapter son code** en fonction des retours d’erreur.
+
+#### 4. Préparation pour des Fonctionnalités Avancées
+
++ **Comprendre les bases pour ajouter des fonctionnalités futures** :
+  + Intégration de cartes interactives (Leaflet).
+  + Envoi d’emails (EmailJS).
+  + Gestion de fichiers (Multer pour les images).
++ **Se familiariser avec le déploiement** d’une application Node.js (ex : Render).
+
+### Comment j'ai procédé
+
+En parallèle de ma formation je rédige un Blog afin de partager comment se déroule ma reconversion professionnelle en tant que développeur.
+
+J'y ai partagé toute la réalisation de ce projet. Le projet est consultable ici 👉 [Blog oCOffee](https://yoannmis.github.io/my-journey/).
 
 ---
 
 ## 📌 À propos du projet
 
-oCoffee est une application web permettant aux clients de découvrir les cafés proposés par la boutique **Les frères Pepper**, située à Hauts-de-Cloques. Le site propose :
+oCoffee est une application web permettant aux clients de découvrir les cafés proposés par la boutique **oCoffee**, située à Hauts-de-Cloques. Le site propose :
 
 + Une **page d'accueil** présentant l'ambiance et les valeurs de la boutique.
 + Un **catalogue interactif** des cafés disponibles.
@@ -36,7 +114,7 @@ Ce projet a été réalisé en utilisant une **architecture MVC**, une base de d
 ### Outils
 
 + **GitHub Projects** : Gestion des tâches avec un tableau Kanban.
-+ **Mocodo** : Modélisation des données (MCD/MLD/MPD).
++ **[Mocodo](https://www.mocodo.net/)** : Modélisation des données (MCD/MLD/MPD).
 + **Render** : Hébergement et déploiement (à venir).
 
 ---
