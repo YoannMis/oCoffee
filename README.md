@@ -223,10 +223,10 @@ Ce projet a été réalisé en utilisant une **architecture MVC**, une base de d
         Output :
         
         ```bash
-        Mot de passe pour l\'utilisateur <username> :  <taper_le_mot_de_passe_ici>
+        Mot de passe pour l\'utilisateur <nom_utilisateur> :  <taper_le_mot_de_passe_ici>
         ```
 
-        Si l'authentification a réussi avec `<username>`=ocoffee:
+        Si l'authentification a réussi avec `<nom_utilisateur>`=ocoffee:
 
         ```bash
         ocoffee=>
@@ -235,13 +235,13 @@ Ce projet a été réalisé en utilisant une **architecture MVC**, une base de d
     + Exécuter le script SQL pour créer les tables dans la BDD qu'on a créée. Se déconnecter de l'utilisateur et lancer la commande suivante dans le terminal :
 
         ```bash
-        psql -U <username> -d <nom_base_de_données> -f <chemin_du_script_SQL>
+        psql -U <nom_utilisateur> -d <nom_base_de_données> -f <chemin_du_script_SQL>
         ```
 
         Output :
         
         ```bash
-        Mot de passe pour l\'utilisateur <username> :  <taper_le_mot_de_passe_ici>
+        Mot de passe pour l\'utilisateur <nom_utilisateur> :  <taper_le_mot_de_passe_ici>
         ```
 
         Si l'authentification a réussi :
