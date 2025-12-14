@@ -1,7 +1,7 @@
-DROP TABLE IF EXISTS countries;
+DROP TABLE IF EXISTS coffees_have_countries;
 DROP TABLE IF EXISTS coffees;
 DROP TABLE IF EXISTS coffee_attributes;
-DROP TABLE IF EXISTS coffees_have_countries;
+DROP TABLE IF EXISTS countries;
 
 CREATE TABLE IF NOT EXISTS countries (
   country_id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
