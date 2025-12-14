@@ -1,6 +1,6 @@
 # oCoffee – Site Vitrine pour une Boutique de Café
 
-**oCoffee** est un site vitrine pour une boutique de café haut de gamme, développé dans le cadre de ma formation de Concepteur Développeur d'Applications chez [O'Clock](https://oclock.io/formations/concepteur-application-web-ia).
+**oCoffee** est un site vitrine fictif pour une boutique de café haut de gamme, développé dans le cadre de ma formation de Concepteur Développeur d'Applications chez [O'Clock](https://oclock.io/formations/concepteur-application-web-ia).
 
 🔗 **Voir la démo (bientôt disponible)**
 
@@ -80,7 +80,7 @@ Ce projet a été réalisé dans le cadre de ma formation afin de **renforcer me
 
 En parallèle de ma formation je rédige un Blog afin de partager comment se déroule ma reconversion professionnelle en tant que développeur.
 
-J'y ai partagé toute la réalisation de ce projet. Le projet est consultable ici 👉 [Blog oCOffee](https://yoannmis.github.io/my-journey/).
+J'y ai partagé toute la réalisation de ce projet. Le projet est consultable ici 👉 [Blog oCOffee](https://yoannmis.github.io/my-journey/blog/#saison-b-semaine-4-episode-3-projet-en-autonomie-ocoffee).
 
 ---
 
@@ -126,7 +126,7 @@ Ce projet a été réalisé en utilisant une **architecture MVC**, une base de d
 │
 ├── 📂data/                  # Scripts SQL et données d'exemple
 │   ├── create_db.sql      # Script de création de la base de données
-│   └── coffee-sample-data.json
+│   └── coffee-sample-data.json  # Échantillon de données tests
 │
 ├── 📂docs/                  # Documents pour la gestion du projet
 │   └── 📂project-design/     # Wireframes, users stories
@@ -175,18 +175,91 @@ Ce projet a été réalisé en utilisant une **architecture MVC**, une base de d
    npm install
    ```
 
-3. **Configurer la base de données** :
-   + Créer une base de données PostgreSQL nommée `ocoffee` :
+3. **Configurer la base de données avec le client de base de données `psql` de PostgreSQL** :
+    + Seconnecter à PostegreSQL en tant que ***Super Utilisateur*** avec le client `psql` :
 
-     ```bash
-     createdb oCoffee
-     ```
+        ```bash
+        sudo -i -u postgres psql
+        ```
 
-   + Exécuter le script SQL pour créer les tables :
+        Output :
+        
+        ```bash
+        postgres=#
+        ```
 
-     ```bash
-     psql -d oCoffee -f data/create_db.sql
-     ```
+    + Créer un utilisateur :
+
+        ```bash
+        CREATE USER <nom_utilisateur> WITH PASSWORD <'mot_de_passe'>;
+        ```
+
+        Output :
+        
+        ```bash
+        CREATE ROLE
+        ```
+
+    + Créer une base de données PostgreSQL nommée `ocoffee` à rattacher à l'utilisateur créé :
+
+        ```bash
+        CREATE DATABASE <nom_base_de_données> OWNER <nom_utilisateur>;
+        ```
+
+        Output :
+        
+        ```bash
+        CREATE DATABASE
+        ```
+
+    + Tester la connexion à base de données :  
+        Se déconnecter du Super Utilisateur avec la commande `\q`ou `CTRL + D`.  
+        Puis lancer la commande suivante pur se connecter à la base de donnée avec l'utilisateur créé précédemment :
+
+        ```bash
+        psql -U <nom_utilisateur> -d <nom_base_de_données>
+        ```
+        
+        Output :
+        
+        ```bash
+        Mot de passe pour l\'utilisateur <username> :  <taper_le_mot_de_passe_ici>
+        ```
+
+        Si l'authentification a réussi avec `<username>`=ocoffee:
+
+        ```bash
+        ocoffee=>
+        ```
+
+    + Exécuter le script SQL pour créer les tables dans la BDD qu'on a créée. Se déconnecter de l'utilisateur et lancer la commande suivante dans le terminal :
+
+        ```bash
+        psql -U <username> -d <nom_base_de_données> -f <chemin_du_script_SQL>
+        ```
+
+        Output :
+        
+        ```bash
+        Mot de passe pour l\'utilisateur <username> :  <taper_le_mot_de_passe_ici>
+        ```
+
+        Si l'authentification a réussi :
+
+        ```bash
+        DROP TABLE
+        DROP TABLE
+        DROP TABLE
+        DROP TABLE
+        CREATE TABLE
+        CREATE TABLE
+        CREATE TABLE
+        CREATE TABLE
+        INSERT 0 16
+        INSERT 0 14
+        INSERT 0 16
+        INSERT 0 16
+        ```
 
 4. **Configurer les variables d'environnement** :
 
